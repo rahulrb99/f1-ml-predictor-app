@@ -1,0 +1,28 @@
+# Python cache and build
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+env/
+.venv/
+
+# Data and models (keep out of git)
+*.csv
+*.xlsx
+*.pkl
+*.h5
+*.pt
+*.bin
+data/
+models/
+artifacts/
+
+# IDE & OS junk
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+*.env
+.env*
